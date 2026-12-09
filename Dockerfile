@@ -29,7 +29,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 # Alpine rather than scratch: people copy the binary out of this image or use
 # a shell in it. ca-certificates (not just the base image's bundle) keeps
 # update-ca-certificates working for images derived from this one.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates
 ARG VERSION=dev
 LABEL org.opencontainers.image.source="https://github.com/phntom/gcp-aws-assume-role-with-web-identity-helper" \
